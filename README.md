@@ -1,5 +1,3 @@
-# helix-releases
-Compiled Helix RMM server releases (Linux x86_64). Source code is proprietary and not published here.
 Helix — binary releases
 This repository distributes compiled Helix binaries. Helix's source code is proprietary and is not published here or in any release.
 
@@ -41,3 +39,5 @@ The Helix agent installers are distributed separately by the Helix server (Deplo
 
 Licence
 Use of these binaries is governed by the Helix licence agreement in this repository/release (LICENSE.md). Redistribution, reverse engineering and sublicensing are governed by that agreement. Third-party components and their licences are listed in sbom.json.
+
+Replace this section with your actual EULA before publishing
